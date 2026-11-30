@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:dcscor="http://g5.1c.ru/v8/dt/data-composition-system/core" xmlns:form="http://g5.1c.ru/v8/dt/form" xmlns:settings="http://g5.1c.ru/v8/dt/data-composition-system/settings">
   <items xsi:type="form:FormGroup">
     <name>Группа1</name>
     <id>1</id>
@@ -1428,6 +1428,44 @@
             <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
           </items>
           <items xsi:type="form:FormField">
+            <name>ОбъектыМетаданныхПроверятьДвижения</name>
+            <id>2401</id>
+            <title>
+              <key>ru</key>
+              <value>Проверять движения</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ОбъектыМетаданных.ПроверятьДвижения</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ОбъектыМетаданныхПроверятьДвиженияРасширеннаяПодсказка</name>
+              <id>2403</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ОбъектыМетаданныхПроверятьДвиженияКонтекстноеМеню</name>
+              <id>2402</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>CheckBoxField</type>
+            <readOnly>true</readOnly>
+            <editMode>Enter</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ОбъектыМетаданныхПредставление</name>
             <id>59</id>
             <visible>true</visible>
@@ -1697,6 +1735,64 @@
                 </extInfo>
               </extendedTooltip>
               <commandName>Form.Command.КопироватьСтрокуДляВсехБаз</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ОбъектыМетаданныхВключитьПроверкуДвижений</name>
+              <id>2411</id>
+              <title>
+                <key>ru</key>
+                <value>Включить проверку движений</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ОбъектыМетаданныхВключитьПроверкуДвиженийРасширеннаяПодсказка</name>
+                <id>2412</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ВключитьПроверкуДвижений</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ОбъектыМетаданныхОтключитьПроверкуДвижений</name>
+              <id>2421</id>
+              <title>
+                <key>ru</key>
+                <value>Отключить проверку движений</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ОбъектыМетаданныхОтключитьПроверкуДвиженийРасширеннаяПодсказка</name>
+                <id>2422</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ОтключитьПроверкуДвижений</commandName>
               <representation>Auto</representation>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -9507,6 +9603,42 @@
       </edit>
     </columns>
   </attributes>
+  <conditionalAppearance>
+    <items>
+      <use>true</use>
+      <selection>
+        <items>
+          <use>true</use>
+          <field xsi:type="dcscor:DataCompositionField">
+            <value>ОбъектыМетаданныхПроверятьДвижения</value>
+          </field>
+        </items>
+      </selection>
+      <filter>
+        <items xsi:type="settings:DataCompositionFilterItem">
+          <use>true</use>
+          <left xsi:type="dcscor:DataCompositionField">
+            <value>ОбъектыМетаданных.ОбъектМетаданных</value>
+          </left>
+          <comparisonType>NotEqual</comparisonType>
+          <right xsi:type="core:StringValue">
+            <value>Документы</value>
+          </right>
+        </items>
+      </filter>
+      <appearance>
+        <items xsi:type="settings:SettingsParameterValue">
+          <use>true</use>
+          <parameter xsi:type="dcscor:DataCompositionParameter">
+            <value>ТолькоПросмотр</value>
+          </parameter>
+          <values xsi:type="core:BooleanValue">
+            <value>true</value>
+          </values>
+        </items>
+      </appearance>
+    </items>
+  </conditionalAppearance>
   <formCommands>
     <name>Сохранить</name>
     <title>
@@ -9867,6 +9999,40 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>УдалитьНаборМетаданных</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>ВключитьПроверкуДвижений</name>
+    <title>
+      <key>ru</key>
+      <value>Включить проверку движений</value>
+    </title>
+    <id>2431</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ВключитьПроверкуДвижений</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>ОтключитьПроверкуДвижений</name>
+    <title>
+      <key>ru</key>
+      <value>Отключить проверку движений</value>
+    </title>
+    <id>2432</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ОтключитьПроверкуДвижений</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>
