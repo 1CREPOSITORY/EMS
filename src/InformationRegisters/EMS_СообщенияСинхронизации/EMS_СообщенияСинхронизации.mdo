@@ -259,6 +259,23 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
   </resources>
+  <resources uuid="8f3c1a72-5e14-4b9d-9c6a-2d7e0b4f81c5">
+    <name>ИсключитьИзРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исключить из регистрации</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>false</value>
+    </fillValue>
+  </resources>
   <resources uuid="c4e8a1b2-6d3f-4e70-9a15-7b2c8d0e4f61">
     <name>Сообщение</name>
     <synonym>
