@@ -9074,6 +9074,47 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
+            <name>ДиагностикаДвиженияПропущеноНесовместимых</name>
+            <id>3202</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ДиагностикаДвижения.ПропущеноНесовместимых</segments>
+            </dataPath>
+            <extendedTooltip>
+              <name>ДиагностикаДвиженияПропущеноНесовместимыхРасширеннаяПодсказка</name>
+              <id>3203</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ДиагностикаДвиженияПропущеноНесовместимыхКонтекстноеМеню</name>
+              <id>3204</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <readOnly>true</readOnly>
+            <editMode>Enter</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
             <name>ДиагностикаДвиженияВызововHTTP</name>
             <id>2651</id>
             <visible>true</visible>
@@ -14708,9 +14749,29 @@
       <name>РазличийСостава</name>
       <title>
         <key>ru</key>
-        <value>Различий состава регистров</value>
+        <value>Пропущено регистров одной базы</value>
       </title>
       <id>7</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ПропущеноНесовместимых</name>
+      <title>
+        <key>ru</key>
+        <value>Пропущено несовместимых регистров</value>
+      </title>
+      <id>3205</id>
       <valueType>
         <types>String</types>
         <stringQualifiers>
