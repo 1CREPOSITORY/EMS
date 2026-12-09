@@ -24,13 +24,13 @@
   <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="641a55ef-83a4-4c90-b2de-f50129576185"/>
   <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
   <namePrefix>ЦТ_</namePrefix>
-  <configurationExtensionCompatibilityMode>8.3.14</configurationExtensionCompatibilityMode>
+  <configurationExtensionCompatibilityMode>8.3.16</configurationExtensionCompatibilityMode>
   <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
   <defaultRoles>Role.EMS_ОсновнаяРоль</defaultRoles>
-  <version>2026.11.20</version>
+  <version>2026.12.09</version>
   <defaultLanguage>Language.Русский</defaultLanguage>
   <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
   <languages uuid="30354782-b3e3-449a-9eac-4b2a35a984e3">
@@ -58,6 +58,7 @@
   <httpServices>HTTPService.EMS_ExpressData</httpServices>
   <scheduledJobs>ScheduledJob.EMS_ПроверкаСинхронизации</scheduledJobs>
   <scheduledJobs>ScheduledJob.EMS_АктуализацияДанныхПослеСинхронизации</scheduledJobs>
+  <constants>Constant.EMS_ПериодПроверкиДокументовВМесяцах</constants>
   <catalogs>Catalog.EMS_ПараметрыБаз</catalogs>
   <enums>Enum.EMS_ИсточникиЗапускаСинхронизации</enums>
   <enums>Enum.EMS_РежимыОбработкиПолейСверки</enums>

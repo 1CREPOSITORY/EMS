@@ -189,6 +189,21 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
   </resources>
+  <resources uuid="7c4e9a21-8b3d-4f16-a5e0-6d2c1b8f4a90">
+    <name>ПроверятьДвижения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверять движения</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <dimensions uuid="adc4447e-a084-4bcf-aa39-fd042093b887">
     <name>ОбъектМетаданных</name>
     <synonym>

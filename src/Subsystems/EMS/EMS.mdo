@@ -32,4 +32,5 @@
   <content>CommonModule.EMS_АдаптерыСверки</content>
   <content>CommonModule.EMS_АдаптерЗУП</content>
   <content>DataProcessor.EMS_ПроверкаСинхронизации</content>
+  <content>Constant.EMS_ПериодПроверкиДокументовВМесяцах</content>
 </mdclass:Subsystem>
