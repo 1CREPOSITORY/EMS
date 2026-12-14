@@ -56,7 +56,6 @@
       <key>ru</key>
       <value>Период проверки документов</value>
     </title>
-    <showTitle>false</showTitle>
     <extendedTooltip>
       <name>ГруппаПериодПроверкиДокументовРасширеннаяПодсказка</name>
       <id>2425</id>
@@ -68,7 +67,9 @@
       </extInfo>
     </extendedTooltip>
     <type>UsualGroup</type>
-    <extInfo xsi:type="form:UsualGroupExtInfo"/>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <showTitle>false</showTitle>
+    </extInfo>
   </items>
   <items xsi:type="form:FormGroup">
     <name>Группа1</name>
@@ -3073,6 +3074,9 @@
                 <autoFill>true</autoFill>
               </contextMenu>
               <source>СписокПравилОбработкиПолей</source>
+              <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
             </searchStringAddition>
             <viewStatusAddition>
               <name>СписокПравилОбработкиПолейСостояниеПросмотра</name>
@@ -3092,7 +3096,11 @@
                 <id>1134</id>
                 <autoFill>true</autoFill>
               </contextMenu>
+              <type>ViewStatusAddition</type>
               <source>СписокПравилОбработкиПолей</source>
+              <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
             </viewStatusAddition>
             <searchControlAddition>
               <name>СписокПравилОбработкиПолейУправлениеПоиском</name>
@@ -3112,7 +3120,11 @@
                 <id>1137</id>
                 <autoFill>true</autoFill>
               </contextMenu>
+              <type>SearchControlAddition</type>
               <source>СписокПравилОбработкиПолей</source>
+              <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
             </searchControlAddition>
             <extendedTooltip>
               <name>СписокПравилОбработкиПолейРасширеннаяПодсказка</name>
@@ -4880,6 +4892,9 @@
         <items xsi:type="form:Table">
           <name>ДиагностикаОбъекты</name>
           <id>406</id>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ДиагностикаОбъекты</segments>
+          </dataPath>
           <items xsi:type="form:FormField">
             <name>ДиагностикаОбъектыБаза</name>
             <id>413</id>
@@ -5995,6 +6010,9 @@
             <value>Детализация чтения и ключей</value>
           </title>
           <titleLocation>Top</titleLocation>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ДиагностикаЧтение</segments>
+          </dataPath>
           <items xsi:type="form:FormField">
             <name>ДиагностикаЧтениеБаза</name>
             <id>810</id>
@@ -7885,6 +7903,9 @@
         <items xsi:type="form:Table">
           <name>ДиагностикаПакеты</name>
           <id>700</id>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ДиагностикаПакеты</segments>
+          </dataPath>
           <items xsi:type="form:FormField">
             <name>ДиагностикаПакетыБаза</name>
             <id>482</id>
@@ -11919,7 +11940,7 @@
         <toolTipRepresentation>ShowTop</toolTipRepresentation>
         <extendedTooltip>
           <name>СтраницаДиагностикаПроизводительностиРасширеннаяПодсказка</name>
-          <id>499</id>
+          <id>3206</id>
           <type>Label</type>
           <autoMaxHeight>true</autoMaxHeight>
           <horizontalStretch>true</horizontalStretch>
@@ -16126,42 +16147,6 @@
       </edit>
     </columns>
   </attributes>
-  <conditionalAppearance>
-    <items>
-      <use>true</use>
-      <selection>
-        <items>
-          <use>true</use>
-          <field xsi:type="dcscor:DataCompositionField">
-            <value>ОбъектыМетаданныхПроверятьДвижения</value>
-          </field>
-        </items>
-      </selection>
-      <filter>
-        <items xsi:type="settings:DataCompositionFilterItem">
-          <use>true</use>
-          <left xsi:type="dcscor:DataCompositionField">
-            <value>ОбъектыМетаданных.ОбъектМетаданных</value>
-          </left>
-          <comparisonType>NotEqual</comparisonType>
-          <right xsi:type="core:StringValue">
-            <value>Документы</value>
-          </right>
-        </items>
-      </filter>
-      <appearance>
-        <items xsi:type="settings:SettingsParameterValue">
-          <use>true</use>
-          <parameter xsi:type="dcscor:DataCompositionParameter">
-            <value>ТолькоПросмотр</value>
-          </parameter>
-          <values xsi:type="core:BooleanValue">
-            <value>true</value>
-          </values>
-        </items>
-      </appearance>
-    </items>
-  </conditionalAppearance>
   <formCommands>
     <name>Сохранить</name>
     <title>
